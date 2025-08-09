@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niranjan R - Academic Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #2c003e, #0a0a23);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Spider-verse comic dot background */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(rgba(255, 0, 255, 0.3) 1px, transparent 1px);
+            background-size: 10px 10px;
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(90deg, #ff007f, #00e6e6);
+            color: black;
+            border-bottom: 5px solid #ff007f;
+        }
+
+header img {
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    border: 4px solid #00e6e6;
+    box-shadow: 0 0 20px #7c2852, 0 0 40px #00e6e6, 0 0 60px #ff007f;
+    animation: rotateProfile 10s linear infinite, neonPulse 2s ease-in-out infinite;
+}
+
+@keyframes rotateProfile {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes neonPulse {
+    0%, 100% {
+        box-shadow: 0 0 20px #ff007f, 0 0 40px #00e6e6, 0 0 60px #ff007f;
+    }
+    50% {
+        box-shadow: 0 0 30px #00e6e6, 0 0 60px #ff007f, 0 0 90px #00e6e6;
+    }
+}
+        h1 {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-top: 15px;
+            text-shadow: 2px 2px #000;
+        }
+
+         marquee {
+            background: #ff007f;
+            color: white;
+            font-weight: bold;
+            padding: 8px 0;
+            font-size: 1.1em;
+            border-bottom: 3px solid #00e6e6;
+        }
+
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            backdrop-filter: blur(5px);
+            border-left: 4px solid #ff007f;
+        }
+
+        h2 {
+            color: #00e6e6;
+            text-shadow: 1px 1px #ff007f;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            border-top: 2px solid #ff007f;
+        }
+
+        a {
+            color: #ff4fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #00e6e6;
+        }
+
+       
+    </style>
+</head>
+<body>
+
+<header>
+    
+    <img src="https://i.pinimg.com/736x/de/90/c1/de90c11d0d543526aca38b6a03cbc9bb.jpg" alt="Niranjan R Photo">
+    <h1 id="name">Niranjan R</h1>
+    <p>Leaping into the Multiverse of Knowledge | B.Tech IT (2024–2028)</p>
+</header>
+
+<marquee behavior="scroll" direction="left" scrollamount="6">
+    🚀 Welcome to Niranjan R's Academic Portfolio | Swinging into the Spider-Verse of Knowledge! 🕷️
+</marquee>
+
+<main>
+    <section>
+        <h2>Academic Details</h2>
+        <ul>
+            <li>B.Tech in Information Technology — Sri Venkateshwara College of Engineering (2024–2028)</li>
+            <li>Higher Secondary — Nazareth matriculation Higher Secondary School (2022–2024)</li>
+           </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>Python, Java</li>
+            <li>HTML5, CSS3, JavaScript</li>
+            <li>React.js, Tailwind CSS</li>
+            <li>Data Structures & Algorithms</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact Info</h2>
+        <p>Email: <a href="mailto:niranjan25262@gmail.com">niranjan25262@gamil.com</a></p>
+        <p>Phone: +91 8248760198</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/niranjan-r-39b534333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/niranjan-r</a></p>
+        <p>GitHub: <a href="https://github.com/niranjan-r" target="_blank">github.com/niranjan-r</a></p>
+    </section>
+</main>
+
+<footer>
+    &copy; <span id="year"></span> Niranjan R — Swinging Through Knowledge
+</footer>
+
+<script>
+    // Set current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
